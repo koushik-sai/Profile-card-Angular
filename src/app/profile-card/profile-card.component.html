@@ -1,0 +1,10 @@
+<div class="card">
+  <img [src]="profileImage" alt="Profile photo" class="avatar" />
+  <h2>{{ name }}</h2>
+  <h4>{{ role }}</h4>
+  <p>{{ bio }}</p>
+
+  <button (click)="toggleFollow()">
+    {{ isFollowing ? 'Following ✔️' : 'Follow ➕' }}
+  </button>
+</div>
